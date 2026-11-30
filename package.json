@@ -39,12 +39,12 @@
   "dependencies": {
     "chrono-node": "^2.10.3",
     "date-fns": "^4.4.0",
-    "date-holidays": "^3.39.1"
+    "date-holidays": "^3.39.2"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.10",
+    "@testing-library/user-event": "^14.6.13",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^18.3.7",
     "@typescript-eslint/eslint-plugin": "^7.18.0",
