@@ -23,5 +23,5 @@ interface CalendarProps {
     onAnnounce: (msg: string) => void;
     config: CalendarConfig;
 }
-export declare function Calendar({ month, onMonthChange, selectionMode, selectedDate, rangeValue, previewRange, onDayClick, onDayHover, onAnnounce, config, }: CalendarProps): import("react/jsx-runtime").JSX.Element;
+export declare function Calendar({ month, onMonthChange, selectionMode, selectedDate, rangeValue, previewRange, onDayClick, onDayHover, onAnnounce, config, }: CalendarProps): import("react").JSX.Element;
 export {};

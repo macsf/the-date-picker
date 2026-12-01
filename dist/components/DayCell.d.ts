@@ -15,9 +15,10 @@ interface DayCellProps {
     isToday: boolean;
     isWeekend: boolean;
     holidays: HolidayInfo[];
+    showHolidays: boolean;
     onClick: (date: Date) => void;
     onMouseEnter: (date: Date) => void;
     onMouseLeave: () => void;
 }
-export declare function DayCell({ date, isCurrentMonth, isSelected, isRangeStart, isRangeEnd, isInRange, isRowStart, isRowEnd, isDisabled, isToday, isWeekend, holidays, onClick, onMouseEnter, onMouseLeave, }: DayCellProps): import("react/jsx-runtime").JSX.Element;
+export declare function DayCell({ date, isCurrentMonth, isSelected, isRangeStart, isRangeEnd, isInRange, isRowStart, isRowEnd, isDisabled, isToday, isWeekend, holidays, showHolidays, onClick, onMouseEnter, onMouseLeave, }: DayCellProps): import("react").JSX.Element;
 export {};

@@ -1,3 +1,4 @@
+import React from 'react';
 import type { DatePickerTheme } from '../theme/types';
 import type { Preset } from '../utils/presets';
 import type { CustomHolidayConfig } from '../hooks/useHolidays';
@@ -34,6 +35,23 @@ export interface DatePickerProps {
     todayButtonLabel?: string;
     mode?: 'inline' | 'popover';
     triggerFormat?: string;
+    /** Shown in the popover field before a date is chosen. */
+    triggerPlaceholder?: string;
+    /** Accessible name for the default popover button. */
+    triggerAriaLabel?: string;
+    /**
+     * Render the form field yourself. Put `ref` and `onClick` on the control
+     * that should open the calendar, and show `label` as its value.
+     */
+    trigger?: (field: DatePickerTriggerField) => React.ReactNode;
     className?: string;
 }
-export declare function DatePicker({ numberOfMonths, selectionMode, value, onChange, locale, theme, presets, presetDisplay, presetDropdownPlaceholder, presetDropdownAriaLabel, customHolidays, holidayTypes, showNaturalLanguageInput, showPresets, showHolidays, showWeekNumbers, minDate: minDateProp, maxDate: maxDateProp, from, until, disabledDates, weekStartsOn, highlightWeekends, showTodayButton, todayButtonLabel, mode, triggerFormat, className, }: DatePickerProps): import("react/jsx-runtime").JSX.Element;
+export interface DatePickerTriggerField {
+    ref: React.RefCallback<HTMLElement>;
+    onClick: () => void;
+    /** Formatted date, or an empty string when nothing is selected. */
+    label: string;
+    placeholder: string;
+    isOpen: boolean;
+}
+export declare function DatePicker({ numberOfMonths, selectionMode, value, onChange, locale, theme, presets, presetDisplay, presetDropdownPlaceholder, presetDropdownAriaLabel, customHolidays, holidayTypes, showNaturalLanguageInput, showPresets, showHolidays, showWeekNumbers, minDate: minDateProp, maxDate: maxDateProp, from, until, disabledDates, weekStartsOn, highlightWeekends, showTodayButton, todayButtonLabel, mode, triggerFormat, triggerPlaceholder, triggerAriaLabel, trigger, className, }: DatePickerProps): React.JSX.Element;

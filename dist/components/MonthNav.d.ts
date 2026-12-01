@@ -8,5 +8,5 @@ interface MonthNavProps {
     minDate?: Date;
     maxDate?: Date;
 }
-export declare function MonthNav({ month, onPrev, onNext, onMonthSelect, onYearSelect, locale, minDate, maxDate, }: MonthNavProps): import("react/jsx-runtime").JSX.Element;
+export declare function MonthNav({ month, onPrev, onNext, onMonthSelect, onYearSelect, locale, minDate, maxDate, }: MonthNavProps): import("react").JSX.Element;
 export {};

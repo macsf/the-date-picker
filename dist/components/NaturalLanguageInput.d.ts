@@ -6,5 +6,5 @@ interface NaturalLanguageInputProps {
         range?: [Date, Date];
     }) => void;
 }
-export declare function NaturalLanguageInput({ selectionMode, locale, onCommit, }: NaturalLanguageInputProps): import("react/jsx-runtime").JSX.Element;
+export declare function NaturalLanguageInput({ selectionMode, locale, onCommit, }: NaturalLanguageInputProps): import("react").JSX.Element;
 export {};

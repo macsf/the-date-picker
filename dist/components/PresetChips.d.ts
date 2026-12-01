@@ -10,5 +10,5 @@ interface PresetChipsProps {
     dropdownPlaceholder?: string;
     dropdownAriaLabel?: string;
 }
-export declare function PresetChips({ presets, value, minDate, maxDate, disabledDates, onSelect, display, dropdownPlaceholder, dropdownAriaLabel, }: PresetChipsProps): import("react/jsx-runtime").JSX.Element;
+export declare function PresetChips({ presets, value, minDate, maxDate, disabledDates, onSelect, display, dropdownPlaceholder, dropdownAriaLabel, }: PresetChipsProps): import("react").JSX.Element;
 export {};

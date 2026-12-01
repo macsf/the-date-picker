@@ -9,6 +9,7 @@ export declare function usePopover(): {
     close: () => void;
     toggle: () => void;
     position: PopoverPosition;
-    triggerRef: import("react").MutableRefObject<HTMLElement | null>;
-    popoverRef: import("react").MutableRefObject<HTMLElement | null>;
+    placed: boolean;
+    triggerRef: import("react").RefObject<HTMLElement | null>;
+    popoverRef: import("react").RefObject<HTMLElement | null>;
 };

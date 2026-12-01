@@ -6,6 +6,17 @@ export declare const OPEN_FUTURE_YEAR_SPAN = 10;
 /** Years on each side of the visible year when neither bound is set. */
 export declare const UNBOUNDED_YEAR_SPAN = 10;
 export declare function clampVisibleMonth(month: Date, minDate?: Date, maxDate?: Date): Date;
+/** Today when it can be selected, otherwise the nearest in-range day. */
+export declare function getAnchorDate(minDate?: Date, maxDate?: Date, today?: Date): Date;
+/**
+ * Months to show when the picker opens.
+ * One month shows the anchor month.
+ * Two months put the anchor month on the right and the previous month on the left.
+ */
+export declare function getVisibleMonths(numberOfMonths: 1 | 2, minDate?: Date, maxDate?: Date, today?: Date): {
+    left: Date;
+    right: Date;
+};
 export declare function getSelectableYears(visibleYear: number, minDate?: Date, maxDate?: Date): number[];
 declare const RELATIVE_SHIFTS: {
     readonly yearsAgo: typeof subYears;
