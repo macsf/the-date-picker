@@ -1,0 +1,29 @@
+The Date Picker
+Copyright (c) 2026 Sutthichok Wongthavorn
+
+This product's source code is licensed under the MIT License (see LICENSE).
+Third-party software is listed in THIRD-PARTY-NOTICES.md.
+
+---
+
+Holiday data notice
+
+The file dist/holidays.json (and its source, src/data/holidays.json) contains
+holiday data derived from the date-holidays package by commenthol:
+https://github.com/commenthol/date-holidays
+
+That data is licensed under the Creative Commons Attribution-ShareAlike 4.0
+International License (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The upstream data relies on Wikipedia articles. For the Thailand data, the
+upstream attribution is:
+https://en.wikipedia.org/wiki/Public_holidays_in_Thailand
+
+Attribution (per CC BY-SA 4.0): holiday dates and names are derived from
+date-holidays (commenthol), which draws on the Wikipedia sources linked from
+its data files. Changes made in this project, including custom holiday
+entries in src/data/custom-holidays.json, are also licensed under CC BY-SA 4.0.
+
+The MIT License in LICENSE covers the code only. It does not apply to the
+holiday data.

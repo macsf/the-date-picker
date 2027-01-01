@@ -461,6 +461,14 @@ import 'the-date-picker/datepicker.css'
 
 
 
+## License
+
+The source code is licensed under the [MIT License](./LICENSE).
+
+The holiday data in `dist/holidays.json` is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). It is derived from [date-holidays](https://github.com/commenthol/date-holidays). See [NOTICE](./NOTICE).
+
+Third-party components and their licenses are listed in [THIRD-PARTY-NOTICES.md](./THIRD-PARTY-NOTICES.md).
+
 ## Dev & demo
 
 ```bash
